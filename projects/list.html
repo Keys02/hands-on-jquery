@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" type="text/css" href="assets/css/style.css">
+    <script src="assets/js/jquery-3.7.1.min.js"></script>
+    <style>
+        body {
+            font-family: Outfit, Helvetica, Sans-serif
+        }
+
+        .my-list {
+            background-color: orange;
+            border: 1px solid black;
+            border-radius: 5px;
+        }
+        button {
+            border: none;
+            background-color: grey;
+            padding: 10px; 
+            border-radius: 10px;
+            color: white; 
+            cursor: pointer
+        }
+    </style>
+</head>
+<body>
+    <h1>List of Ingredients😋</h1>
+    <ul class="my-list">
+        <li>Tomato</li>
+        <li>Pepper</li>
+        <li>Onion</li>
+        <li>Ginger</li>
+        <li>Cabbage</li>
+    </ul>
+    <button>Change background</button>
+    <script>
+        window.jQuery || document.write("<script src='assets/js/jquery-3.7.1.min.js'><\/script>") </script>
+    <script>
+        $('.my-list li:nth-child(2)').replaceWith('<li>Carrot</li>')
+
+        $('button').on('click', () => {
+            $('.my-list').css('backgroundColor', 'tomato')
+        })
+        // Mistake 1: To apply fadeIn() animation on an element first hide() the element, don't attempt to change the opacity.
+        $('#errors').html('<h2>You are making a huge mistake</h2>')
+    </script>
+    <script type="text/js" src="assets/js/script.js"></script>
+</body>
+</html>
