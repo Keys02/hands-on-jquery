@@ -42,7 +42,13 @@
         $('.my-list li:nth-child(2)').replaceWith('<li>Carrot</li>')
 
         $('button').on('click', () => {
-            $('.my-list').css('backgroundColor', 'tomato')
+            $('.my-list').css({
+                'backgroundColor': 'tomato', 'border': '4px solid black'
+            })
+        })
+
+        $('li').each((this) => {
+
         })
         // Mistake 1: To apply fadeIn() animation on an element first hide() the element, don't attempt to change the opacity.
         $('#errors').html('<h2>You are making a huge mistake</h2>')
